@@ -4,8 +4,8 @@ A first-person exploration and photography game.
 
 ## Development automation
 
-The CrewAI development workflow will be added on the `crewai-agent-test` branch. It is intended to research project assets, plan features, review code, and track development progress.
+A controlled LangGraph development workflow is being prototyped on the `langgraph-agent-test` branch. It separates research analysis, planning, independent review, and report generation.
 
-The automation will use GitHub as its only external integration. Its initial write policy is report-only; test reports are restricted to `reports/crewai-test/` on the test branch.
+The earlier CrewAI experiment remains isolated on `crewai-agent-test`; it is not required by this LangGraph prototype. Neither branch changes the game's main development branch.
 
-See the CrewAI workflow documentation and configuration on the `crewai-agent-test` branch once scaffolding is added.
+See the README on `langgraph-agent-test` for setup, current limitations, and validation steps.
