@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "CrewAI development workflow for ELSEWHERE: research, feature planning, code review, and progress tracking."
 requires-python = ">=3.10,<3.14"
 dependencies = [
-  "crewai[tools]>=1.15.14,<2.0.0",
+  "crewai[openai]>=1.15.14,<2.0.0",
   "python-dotenv>=1.0.1",
 ]
 
